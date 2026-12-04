@@ -1,0 +1,12 @@
+PROJETO: 3 sinais de que sua obra está perdendo dinheiro
+
+Abra index.html em um navegador para ver o carrossel interativo. Use as setas ou os botões. A página também permite imprimir/salvar em PDF. A legenda está em legenda.txt e a foto original em assets/obra-editorial.png.
+
+Direção de arte: editorial de construção civil, azul-marinho, laranja de segurança, fotografia dramática de canteiro, formato vertical 4:5.
+
+O material traz alertas gerais de gestão; revise exemplos e linguagem para a realidade da empresa e valide recomendações técnicas com profissional habilitado.
+
+
+STORY: abra story.html para a versão vertical 9:16, com estilo cinematográfico original inspirado em energia de filme de vendas. Use a opção Salvar Story em PDF para exportar. A legenda está em story-legenda.txt.
+
+O tema visual reutilizável foi salvo em tema-story-vendas-no-canteiro.md.
